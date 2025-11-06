@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "eclipse-api",
+	"version": "${version}",
+	"name": "Eclipse API",
+	"description": "This is a Mod API that simplifies a variety of processes.",
+	"authors": [ "ljws11" ],
+	"license": "CC0-1.0",
+	"icon": "assets/eclipse-api/icon.png",
+	"environment": "*",
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
